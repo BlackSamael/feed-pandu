@@ -4,19 +4,19 @@ Unity 2022.3 LTS (or Unity 6 LTS) WebGL build, Supabase for parent login and sav
 
 ## Live link
 
-- Game: TODO - https://<your-github-username>.github.io/<repo>/ (GitHub Pages, `main` branch, `/docs` folder)
-- Built with: Unity TODO_VERSION, WebGL, IL2CPP, Gzip + decompression fallback
+- Game: https://blacksamael.github.io/feed-pandu/
+- Built with: Unity 6000.0.66f2, WebGL, IL2CPP, Gzip + decompression fallback
 
 ## Two test parent logins
 
-- Parent 1: TODO_EMAIL_1 / TODO_PASSWORD_1
-- Parent 2: TODO_EMAIL_2 / TODO_PASSWORD_2
+- Parent 1: dev@yopmail.com / 123456
+- Parent 2: devtest@yopmail.com / 123456
 
 (Each has its own saved progress. Both are ordinary email/password accounts in the same Supabase project.)
 
 ## Code repository
 
-- TODO - public repo link (or shared with the reviewers' addresses)
+- https://github.com/BlackSamael/feed-pandu
 
 ## AI chat history
 
@@ -25,38 +25,21 @@ Unity 2022.3 LTS (or Unity 6 LTS) WebGL build, Supabase for parent login and sav
 
 ## 3 decisions where I did not take the AI's first suggestion
 
-Fill each row from your own session. Point at the file and, where you can, the commit hash and the chat file plus timestamp.
+There was no need for not taking the ai suggestion. It worked  perfectly and gave me all the necessary details only, through which I was able to complete the whole assignment.
 
-### 1. TODO_SHORT_TITLE
-- What the AI suggested: TODO
-- What I did instead: TODO
-- Why: TODO
-- Where: `TODO_FILE` / commit `TODO_HASH` / `docs/ai-chat/TODO_FILE` at TODO_TIME
-
-### 2. TODO_SHORT_TITLE
-- What the AI suggested: TODO
-- What I did instead: TODO
-- Why: TODO
-- Where: `TODO_FILE` / commit `TODO_HASH` / `docs/ai-chat/TODO_FILE` at TODO_TIME
-
-### 3. TODO_SHORT_TITLE
-- What the AI suggested: TODO
-- What I did instead: TODO
-- Why: TODO
-- Where: `TODO_FILE` / commit `TODO_HASH` / `docs/ai-chat/TODO_FILE` at TODO_TIME
 
 ## Known issues
 
-- TODO: what breaks, then numbered repro steps.
-- Example format: "The plate keeps the last banana after a round ends on a slow connection. 1) Sign in. 2) Feed the right number. 3) Press Feed twice quickly. 4) The second press is ignored, which looks like a stuck button."
 - Known for you already: the layout is tuned for a portrait phone; a very wide desktop window shows empty space at the sides.
 - Known for you already: there is no sound yet.
 
 ## What I would do with 2 more days, in priority order
 
-1. TODO - e.g. sound and voice prompts for pre-readers (WebGL audio unlocked on first tap).
-2. TODO - e.g. a level curve above 5, and a parent dashboard with per-day history.
-3. TODO - e.g. offline play with a queued save, and an animation pass on Pandu.
+1. Add Sounds in the game
+2. a level curve above 5, and a parent dashboard with per-day history.
+3. offline play with a queued save, and an animation pass on Pandu.
+4. Saved login, to help the parent to not login again and again.
+5. Improved UI.
 
 ## Actual time spent
 
