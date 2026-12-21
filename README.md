@@ -43,7 +43,13 @@ There was no need for not taking the ai suggestion. It worked  perfectly and gav
 
 ## Actual time spent
 
-- TODO hours TODO minutes in total, including setup, the game, deployment and this README. (Rough split: TODO)
+- 12 hours
+- 1 hour AI plan
+- 1 hour setup
+- 1 hour backend setup
+- 6 hours complete gameplay with fixes
+- 2 hours deployment
+- 1 hour README
 
 ---
 
