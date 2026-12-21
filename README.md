@@ -1,4 +1,4 @@
-# Feed Pandu - OAKS take-home submission
+# Feed Pandu
 
 Unity 6000.0.66f2 LTS WebGL build, Supabase for parent login and saved progress.
 
