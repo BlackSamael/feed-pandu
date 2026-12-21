@@ -1,6 +1,6 @@
 # Feed Pandu - OAKS take-home submission
 
-Unity 2022.3 LTS (or Unity 6 LTS) WebGL build, Supabase for parent login and saved progress.
+Unity 6000.0.66f2 LTS WebGL build, Supabase for parent login and saved progress.
 
 ## Live link
 
@@ -20,12 +20,14 @@ Unity 2022.3 LTS (or Unity 6 LTS) WebGL build, Supabase for parent login and sav
 
 ## AI chat history
 
-- `docs/ai-chat/` - exported sessions, one file per work session, named `01-setup`, `02-gameplay`, and so on.
-- Screenshots of the parts that matter are in the same folder if an export was not possible.
+- https://chatgpt.com/s/cx_6b28b9299564819195e65aafb8f517bb
+- https://chatgpt.com/share/6b28b86a-4e20-83ee-a7f4-e90c37def80f
 
 ## 3 decisions where I did not take the AI's first suggestion
 
-There was no need for not taking the ai suggestion. It worked  perfectly and gave me all the necessary details only, through which I was able to complete the whole assignment.
+- *UI built in C# instead of prefabs.* The AI's plan assumed prefabs wired in the editor. I built every screen from code (Assets/Scripts/UI/), so the layout is generated from shared constants and the whole game stays reviewable as source.
+- *No Supabase SDK.* The AI kept reaching for packages and plugins. I call the REST API directly with UnityWebRequest, which kept the dependency count at zero and made the one login bug a two-line URL fix.
+- *Portrait, one progress row per parent.* Fixed 540x1080 canvas rather than a responsive layout, because the game is played on a phone; and progress keyed per parent account rather than per child.
 
 
 ## Known issues
